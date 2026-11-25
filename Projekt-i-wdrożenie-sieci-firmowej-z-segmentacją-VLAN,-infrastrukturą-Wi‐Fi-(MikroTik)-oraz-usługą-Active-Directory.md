@@ -1,6 +1,3 @@
-# Projekt i wdrożenie sieci firmowej z segmentacją VLAN, infrastrukturą Wi-Fi (MikroTik) oraz usługą Active Directory
-
----
 
 ## 1\. Założenia i architektura projektu
 
